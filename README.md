@@ -1,144 +1,139 @@
+# 🍽️ FlavourFleetIndia
 
-
-````markdown
-# FlavourFleetIndia 🍽️
-
-![Project Banner](https://s3-alpha.figma.com/hub/file/4497500644/df9c6630-26e0-410b-b8ed-463a0602251a-cover.png)
-
-**FlavourFleetIndia** is a fully responsive online food delivery platform built from scratch.  
-It includes both front-end and back-end functionality, demonstrating full-stack development skills.
-
----
+A full-stack food ordering application built to make online food ordering simple and convenient. The project includes a customer-facing frontend, a backend API, and an admin panel for managing food items and orders.
 
 ## 🚀 Features
 
-- Fully responsive UI for desktop, tablet, and mobile.  
-- Browse restaurants, view menus, add items to cart, and checkout.  
-- Vendor dashboard to manage restaurant orders and menu items.  
-- Admin dashboard to manage users, restaurants, orders, and menu.  
-- Built from scratch with clean, maintainable code.
+### Customer Frontend
+- Browse available food items.
+- Add and remove items from the cart.
+- Update cart quantities and view the total amount.
+- User registration and login.
+- Authentication using tokens.
+- Place food orders.
+- Complete order verification.
+- View order history in My Orders.
+- Persistent cart functionality.
 
----
+### Admin Panel
+- Add new food items.
+- View and manage food listings.
+- View customer orders.
+- Manage order information.
 
-## 💻 Tech Stack
+### Backend
+- REST API endpoints.
+- User authentication.
+- Food item management.
+- Cart management.
+- Order creation and management.
+- MongoDB database integration.
+- Organized routes, controllers, models, and middleware.
 
-- **Frontend:** HTML5, CSS3, JavaScript  
-- **Backend:** Node.js + Express (adjust if different)  
-- **Database:** MongoDB / MySQL / PostgreSQL (adjust if different)  
-- **Other:** RESTful APIs, Authentication, Responsive Design (Flexbox / Grid)
+## 🛠️ Tech Stack
 
----
+**Frontend**
+- React 18
+- Vite
+- JavaScript
+- React Router
+- Axios
+- CSS
 
-## 📂 Project Structure
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- REST APIs
+- Authentication
 
-```plaintext
+**Admin**
+- React
+- Vite
+- JavaScript
+
+## 📁 Project Structure
+
+```text
 FlavourFleetIndia/
-├── frontEnd/          # Frontend code
+│
+├── frontEnd/
 │   ├── src/
 │   ├── public/
 │   └── package.json
-└── backend/           # Backend code
-    ├── controllers/
-    ├── models/
-    ├── routes/
-    └── package.json
-````
+│
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── uploads/
+│   └── package.json
+│
+├── admin/
+│   ├── src/
+│   └── package.json
+│
+├── .gitignore
+└── README.md
+```
 
----
+## ⚙️ Installation & Setup
 
-## ⚙️ Getting Started
-
-### Prerequisites
-
-* Node.js (v12+ or latest)
-* npm / yarn
-* Database installed (e.g., MongoDB, MySQL)
-* Git
-
-### Installation
+### 1. Clone the repository
 
 ```bash
-# Clone the repository
-git clone https://github.com/ahad5333/FlavourFleetIndia.git
+git clone https://github.com/Ayesha-khan-dev/FlavourFleetIndia.git
 cd FlavourFleetIndia
+```
 
-# Frontend dependencies
+### 2. Install dependencies
+
+Install dependencies separately inside the frontend, backend, and admin folders.
+
+```bash
 cd frontEnd
 npm install
+```
 
-# Backend dependencies
+```bash
 cd ../backend
 npm install
 ```
 
-### Running Locally
-
-#### Backend
-
 ```bash
-cd backend
-npm start  # or `node index.js`
+cd ../admin
+npm install
 ```
 
-#### Frontend
+### 3. Configure environment variables
 
-```bash
-cd frontEnd
-npm start  # or `npm run dev`
+Create a `.env` file inside the backend folder and add the environment variables required by the backend configuration, including your MongoDB connection details.
+
+Do not upload your `.env` file or database credentials to GitHub.
+
+### 4. Run the applications
+
+Open separate terminals for the frontend, backend, and admin applications.
+
+Inside each folder, use the development/start script defined in that folder's `package.json`.
+
+The backend API is configured to run at:
+
+```text
+http://localhost:4000
 ```
 
-Access the app at: [http://localhost:3000](http://localhost:3000)
+## 🔐 Security
 
----
+- Environment files are excluded from version control.
+- Dependencies and generated build files are excluded.
+- Uploaded files are excluded from the repository.
 
-## 📸 Screenshots
+## 👩‍💻 Author
 
-| Landing Page                                                                                                   | Menu Page                                                                                                     |
-| -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| ![Landing Page](https://s3-alpha.figma.com/hub/file/4497500644/df9c6630-26e0-410b-b8ed-463a0602251a-cover.png) | ![Menu Page](https://cdn.dribbble.com/userupload/12991112/file/original-eb469bc1025a7ccd17252cd4fdfc96e6.png) |
+**Ayesha Fatima Saba**
 
-| Responsive View                                                                                         | Admin Dashboard                                                                                                     |
-| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| ![Responsive View](https://diviengine.com/wp-content/uploads/2022/09/website-rsponsive-guest-post.jpeg) | ![Admin Dashboard](https://cdn.dribbble.com/userupload/16840244/file/original-4d4142b9edf08fe4e45d495b053f8e75.png) |
-
----
-
-## 🛠 Future Enhancements
-
-* Payment gateway integration (Stripe / Razorpay)
-* Real-time order tracking with WebSockets
-* Push notifications (browser or email)
-* Ratings & reviews for restaurants & dishes
-* Multi-language support (English + Hindi)
-* Deploy to cloud (Heroku / AWS / Azure) with CI/CD
-* UI improvements, accessibility, animations, theming
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repository
-2. Create a new branch (`feature-newFeature`)
-3. Commit your changes & push to your fork
-4. Open a Pull Request describing your changes
-
-Please follow existing code style and add comments/tests where needed.
-
----
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE) – free to use, modify, and distribute.
-
----
-
-## 👤 Author
-
-**Ahad** – Hyderabad, India
-
-* GitHub: [@ahad5333](https://github.com/ahad5333)
-* Email: [ahad53344@gmail.com](mailto:ahad53344@gmail.com)
-
-```
+- GitHub: [@Ayesha-khan-dev](https://github.com/Ayesha-khan-dev)
+- Repository: [FlavourFleetIndia](https://github.com/Ayesha-khan-dev/FlavourFleetIndia)
