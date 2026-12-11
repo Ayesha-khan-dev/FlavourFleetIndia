@@ -136,9 +136,6 @@ This project is licensed under the [MIT License](LICENSE) – free to use, modif
 
 ## 👤 Author
 
-**Ahad** – Hyderabad, India
-
-* GitHub: [@ahad5333](https://github.com/ahad5333)
-* Email: [ahad53344@gmail.com](mailto:ahad53344@gmail.com)
+**Ayesha** – Hyderabad, India
 
 ```
